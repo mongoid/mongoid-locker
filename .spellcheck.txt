@@ -4,6 +4,7 @@ Aidan
 amanfrinati
 api
 backoff
+balancer
 bbed
 BSON
 Bundler
@@ -17,6 +18,8 @@ commit's
 config
 Customizable
 dblock
+Docker's
+Dockerfile
 DocumentCouldNotGetLock
 EmbeddedLockChild
 EmbeddedLockParent
@@ -34,8 +37,10 @@ isdbgrid
 JRuby
 klass
 linter
+localhost
 localTime
 LockError
+lookups
 md
 Mongoid
 mongoid
@@ -46,6 +51,7 @@ mooremo
 msg
 nchainani
 ObjectId
+OpenSSL
 param
 pschrammel
 Rakefile
@@ -72,7 +78,10 @@ subclasses
 tolsen
 TTL
 txt
+Unsharded
+unsharded
 utc
 wuhuizuo
 YAML
 yml
+zulu

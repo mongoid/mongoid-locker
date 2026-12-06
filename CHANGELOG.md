@@ -2,6 +2,7 @@
 
 ### 2.3.2 (Next)
 
+* [#114](https://github.com/mongoid/mongoid-locker/pull/114): Add an isolated September 2013 sharding reproduction using Ruby 2.0.0p247, MongoDB 2.4.6, and published mongoid-locker 0.2.1 on two shards; the original failure did not reproduce - [@dblock](https://github.com/dblock).
 * Your contribution here.
 
 ### 2.3.1 (2026-11-24)
