@@ -20,8 +20,8 @@ jobs:
     env:
       SHARDED_MONGODB_URI: mongodb://localhost:27028/mongoid_locker_sharding_test
     steps:
-      - uses: actions/checkout@v7
-      - uses: ruby/setup-ruby@v1
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: ruby/setup-ruby@34b365e1e32b15356c6b9ac5c747c8bcfc9ffd5b # v1.353.0
         with:
           ruby-version: '3.3'
           bundler-cache: true
@@ -74,8 +74,8 @@ jobs:
       MONGOID_VERSION: ${{ matrix.mongoid }}
       COVERAGE: ${{ matrix.coverage }}
     steps:
-      - uses: actions/checkout@v7
-      - uses: ruby/setup-ruby@v1
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: ruby/setup-ruby@34b365e1e32b15356c6b9ac5c747c8bcfc9ffd5b # v1.353.0
         with:
           ruby-version: ${{ matrix.ruby }}
           bundler-cache: true
@@ -83,7 +83,7 @@ jobs:
         run: bundle exec rspec
       - name: Report coverage
         if: ${{ matrix.coverage == 'true' }}
-        uses: coverallsapp/github-action@v2
+        uses: coverallsapp/github-action@8d6379e14d29928660c4ba802d8e85393440b329 # v2.3.8
         with:
           github-token: ${{ secrets.GITHUB_TOKEN }}
           file: coverage/.resultset.json
