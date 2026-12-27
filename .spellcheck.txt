@@ -17,6 +17,7 @@ commit's
 config
 Customizable
 dblock
+Dependabot
 DocumentCouldNotGetLock
 EmbeddedLockChild
 EmbeddedLockParent
@@ -66,6 +67,7 @@ Sharded
 sharded
 ShardedLockDocument
 sharding
+SHAs
 SimpleCov
 sivagollapalli
 subclasses
